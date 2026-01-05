@@ -1,3 +1,4 @@
+```mermaid
 graph TD
     A[Inicio: Instanciar GestorCocina] --> B{Mostrar Menú Principal}
     B -->|Opción 1| C[Ingresar Datos Receta]
